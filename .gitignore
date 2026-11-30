@@ -1,0 +1,23 @@
+# Wi-Fi and device credentials
+secrets.h
+arduino_secrets.h
+config.h
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Firebase private credentials
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+
+# Arduino build files
+build/
+*.bin
+*.elf
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db
