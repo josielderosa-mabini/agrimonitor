@@ -1,0 +1,16 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "waterLevel": {
+      ".read": "auth != null",
+      ".write": false
+    },
+
+    "sensorData": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.uid === 'YOUR_DEVICE_AUTH_UID'"
+    }
+  }
+}
