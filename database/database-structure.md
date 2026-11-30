@@ -17,7 +17,7 @@ database for remote monitoring.
 - Data Format: JSON
 - Communication Protocol: HTTPS
 - Device Authentication: Firebase Email and Password
-- Sensor Upload Interval: 10 seconds
+- Sensor Upload Interval: 5 seconds
 
 ## 3. Database Structure
 
